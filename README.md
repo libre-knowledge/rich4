@@ -5,16 +5,20 @@
 <https://gitlab.com/libre-knowledge/rich4>  
 [![GitLab CI 持續整合流程狀態標章](https://gitlab.com/libre-knowledge/rich4/badges/main/pipeline.svg?ignore_skipped=true "點擊查看 GitLab CI 持續整合流程的運行狀態")](https://gitlab.com/libre-knowledge/rich4/-/commits/main) [![「檢查專案中的潛在問題」GitHub Actions 作業流程狀態標章](https://github.com/libre-knowledge/rich4/actions/workflows/check-potential-problems.yml/badge.svg "本專案使用 GitHub Actions 自動化檢查專案中的潛在問題")](https://github.com/libre-knowledge/rich4/actions/workflows/check-potential-problems.yml) [![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&logoColor=white "本專案使用 pre-commit 檢查專案中的潛在問題")](https://github.com/pre-commit/pre-commit) [![REUSE 規範遵從狀態標章](https://api.reuse.software/badge/gitlab.com/libre-knowledge/rich4 "本專案遵從 REUSE 規範降低軟體授權合規成本")](https://api.reuse.software/info/gitlab.com/libre-knowledge/rich4)
 
+## 解決方案
+
+以下列舉本主題相關的解決方案：
+
+* （非官方）[大富翁4 重制版 App（rich4-renew-app）](https://github.com/iam567/rich4-renew-app)  
+  使用 Vite 跟 TypeScript 開發，支援 Android、iOS、Windows 跟 macOS 平台的重製版遊戲。
+* （非官方）[lhr0909/richman4-remastered: Native C++/SDL3 port of 大富翁4 (Richman 4) for macOS, Android and iOS — requires your own copy of the game (buy it on Steam). Unofficial; not affiliated with SOFTSTAR.](https://github.com/lhr0909/richman4-remastered)  
+  Native C++/SDL3 port of 大富翁4 (Richman 4) for macOS, Android and iOS — requires your own copy of the game (buy it on Steam). Unofficial; not affiliated with SOFTSTAR.
+* （非官方）[vimacs/rich4_asm: 大富翁4反汇编代码，及其带注释版本 - Codeberg.org](https://codeberg.org/vimacs/rich4_asm)
+
 <!--
 ## 基本概念
 
 以下列舉本主題相關的基本概念說明資源：
-
-（待補）
-
-## 解決方案
-
-以下列舉本主題相關的解決方案：
 
 （待補）
 
