@@ -8,7 +8,7 @@
 # Copyright 2024 林博仁(Buo-ren Lin) <buo.ren.lin@gmail.com>
 # SPDX-License-Identifier: CC-BY-SA-4.0+
 [submodule "大富翁4 重制版 App"]
-	path = 大富翁4 重制版 App
+	path = rich4-renew-app
 	url = https://github.com/iam567/rich4-renew-app.git
 	ignore = dirty
 	shallow = true
