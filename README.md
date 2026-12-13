@@ -13,7 +13,12 @@
   使用 Vite 跟 TypeScript 開發，支援 Android、iOS、Windows 跟 macOS 平台的重製版遊戲。
 * （非官方）[lhr0909/richman4-remastered: Native C++/SDL3 port of 大富翁4 (Richman 4) for macOS, Android and iOS — requires your own copy of the game (buy it on Steam). Unofficial; not affiliated with SOFTSTAR.](https://github.com/lhr0909/richman4-remastered)  
   Native C++/SDL3 port of 大富翁4 (Richman 4) for macOS, Android and iOS — requires your own copy of the game (buy it on Steam). Unofficial; not affiliated with SOFTSTAR.
-* （非官方）[vimacs/rich4_asm: 大富翁4反汇编代码，及其带注释版本 - Codeberg.org](https://codeberg.org/vimacs/rich4_asm)
+* （非官方）[mytbk/rich4: 大富翁4逆向](https://github.com/mytbk/rich4)  
+  應該是最早的逆向工程嘗試。
+* （非官方）[vimacs/rich4_asm: 大富翁4反汇编代码，及其带注释版本 - Codeberg.org](https://codeberg.org/vimacs/rich4_asm)  
+  提供大富翁4的反彙編代碼及其帶註解版本。
+* （非官方）[tytannial/rich4-re: Rich4 game community reconstruction edition](https://github.com/tytannial/rich4-re)  
+  以 C++17 + SDL3 重寫引擎，實現 Windows / Linux 跨平臺運行，並加入寬屏、分辨率無關縮放、設置界面與快捷鍵等現代化體驗。
 
 <!--
 ## 基本概念

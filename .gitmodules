@@ -47,3 +47,11 @@
 	url = https://codeberg.org/vimacs/rich4_asm.git
 	ignore = dirty
 	shallow = true
+[submodule "大富翁4逆向"]
+	path = 大富翁4逆向
+	url = https://github.com/mytbk/rich4.git
+	ignore = dirty
+	shallow = true
+[submodule "大富翁4 逆向重建（Rich4 Recomp）"]
+	path = 大富翁4 逆向重建（Rich4 Recomp）
+	url = https://github.com/tytannial/rich4-re.git
